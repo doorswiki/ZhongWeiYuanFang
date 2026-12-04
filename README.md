@@ -1,52 +1,54 @@
 <div align="center">
 
-# 中维圆方 CJK SC/TC/JP
+# ZhongWeiYuanFang CJK SC/TC/JP
 
-**由 DOORS 中文维基维护的开源字体**
+**An open-source CJK font maintained by DOORS Chinese Wiki**
+
+**English** | [简体中文](README_zh-CN.md)
 
 [![License](https://img.shields.io/badge/License-SIL%20OFL%201.1-B96C00?style=flat-square)](OFL.txt)
-[![Characters](https://img.shields.io/badge/Unicode-33%2C746%20chars-2F1B15?style=flat-square)](#支持范围)
-[![Languages](https://img.shields.io/badge/CJK-SC%20%7C%20TC%20%7C%20JP-5C3A21?style=flat-square)](#支持范围)
+[![Characters](https://img.shields.io/badge/Unicode-33%2C746%20chars-2F1B15?style=flat-square)](#language-coverage)
+[![Languages](https://img.shields.io/badge/CJK-SC%20%7C%20TC%20%7C%20JP-5C3A21?style=flat-square)](#language-coverage)
 
-[下载字体](#下载与安装) · [支持范围](#支持范围) · [从源码生成](#从源码生成) · [协议与致谢](#协议与致谢)
+[Download](#download--install) · [Language Coverage](#language-coverage) · [Build from Source](#build-from-source) · [License & Credits](#license--credits)
 
 <br>
 
-<img src="assets/specimen.png" alt="中维圆方 CJK SC/TC/JP 效果样张" width="100%" />
+<img src="assets/specimen.png" alt="ZhongWeiYuanFang CJK SC/TC/JP Specimen" width="100%" />
 
 </div>
 
 <br>
 
-## 简介
+## Overview
 
-**中维圆方（ZhongWeiYuanFang CJK SC/TC/JP）** 是由 [DOORS 中文维基](https://github.com/DOORS-Chinese-Wiki) 维护的开源字体，基于思源黑体（Source Han Sans / Noto Sans CJK）制作，并合入了 **DARKOVARD** 的 `DOORS (Revamped)` 英文与自定义 Emoji。可用于维基、字幕、海报、游戏模组及各类个人或商业设计项目。
+**ZhongWeiYuanFang CJK SC/TC/JP（中维圆方 CJK SC/TC/JP）** is an open-source font maintained by [DOORS Chinese Wiki](https://github.com/DOORS-Chinese-Wiki). It is derived from Source Han Sans / Noto Sans CJK and merges the Latin glyphs and custom emojis from **DARKOVARD**'s `DOORS (Revamped)`. It can be used freely for wikis, subtitles, posters, game mods, and personal or commercial design projects.
 
-## 支持范围
+## Language Coverage
 
-共收录 **33,746** 个 Unicode 字符，目前专注简中、繁中与日文：
+Covers **33,746** Unicode characters, focusing on Simplified Chinese, Traditional Chinese, and Japanese:
 
-| 语种 | 状态 | 收录内容 |
+| Language / Script | Status | Coverage |
 | :--- | :---: | :--- |
-| **SC 简体中文** | ✅ | CJK 基本区（20,992）+ 扩展 A（6,592）+ 扩展 B+（2,369）+ 中文标点 |
-| **TC 繁体中文** | ✅ | Big5 / CJK 常用与生僻繁体字 |
-| **JP 日文** | ✅ | 平假名、片假名与常用日文汉字 |
-| **KO_KR 韩文** | 🕒 | 暂未收录韩文谚文，**如有需要请开 Issue，有人用我们再做** |
-| **Latin & Emoji** | ✅ | 英文、数字、符号与 65 个 DOORS 自定义 Emoji（如 `🚪` `👁` `💀` `🔦` `🔒` `🛗` `🪙` `🪷`） |
+| **SC (Simplified Chinese)** | ✅ | CJK Unified Ideographs (20,992) + Ext-A (6,592) + Ext-B+ (2,369) + Chinese punctuation |
+| **TC (Traditional Chinese)** | ✅ | Common and extended Big5 / CJK Traditional Chinese characters |
+| **JP (Japanese)** | ✅ | Hiragana, Katakana, and common Japanese Kanji |
+| **KO_KR (Korean)** | 🕒 | Hangul is not included yet; **please open an Issue if you need it—we will build it on demand** |
+| **Latin & Emoji** | ✅ | Latin letters, digits, symbols, and 65 custom DOORS emojis (`🚪` `👁` `💀` `🔦` `🔒` `🛗` `🪙` `🪷`, etc.) |
 
-## 下载与安装
+## Download & Install
 
-在 [`fonts/`](fonts/) 目录中任选一种格式下载安装：
+Download either format from the [`fonts/`](fonts/) directory:
 
-- **[`中维圆方_CJK_SC_TC_JP.ttf`](fonts/中维圆方_CJK_SC_TC_JP.ttf)** — 兼容性最广，适合 Windows / Office / 剪映 / 游戏引擎
-- **[`中维圆方_CJK_SC_TC_JP.otf`](fonts/中维圆方_CJK_SC_TC_JP.otf)** — 体积更小，适合 Adobe / Affinity 等排版与设计软件
+- **[`中维圆方_CJK_SC_TC_JP.ttf`](fonts/中维圆方_CJK_SC_TC_JP.ttf)** — Widest compatibility; recommended for Windows, Office, video editors, and game engines
+- **[`中维圆方_CJK_SC_TC_JP.otf`](fonts/中维圆方_CJK_SC_TC_JP.otf)** — Smaller file size; works well in Adobe, Affinity, and desktop publishing tools
 
 > [!TIP]
-> `.ttf` 与 `.otf` 二选一安装即可，避免软件内出现重名冲突。安装后在字体列表中搜索 **「中维圆方 CJK SC/TC/JP」**。
+> Install either `.ttf` or `.otf`—not both—to avoid duplicate font name conflicts. Once installed, look for **ZhongWeiYuanFang CJK SC/TC/JP** (or **中维圆方 CJK SC/TC/JP**) in your font picker.
 
-## 从源码生成
+## Build from Source
 
-仓库提供了生成脚本 [`src/doors_font_maker.py`](src/doors_font_maker.py)，可在本地自行重新构建或二次修改：
+The generator script [`src/doors_font_maker.py`](src/doors_font_maker.py) is included if you want to rebuild or customize the font locally:
 
 ```bash
 pip install -r requirements.txt
@@ -59,37 +61,38 @@ python3 src/doors_font_maker.py \
 ```
 
 <details>
-<summary>展开查看常用参数与目录结构</summary>
+<summary>CLI options & repository structure</summary>
 
-### 常用参数
+### Common Options
 
-| 参数 | 默认值 | 说明 |
+| Option | Default | Description |
 | :--- | :--- | :--- |
-| `--chars` | 全部 | 仅处理指定字符，用于快速测试 |
-| `--seed` | `42` | 随机种子 |
-| `--merge-latin` | 无 | 合并英文与 Emoji 字体文件 |
-| `--workers` | 自动 | 并行进程数 |
+| `--chars` | All | Process only the specified characters for quick testing |
+| `--seed` | `42` | Random seed |
+| `--merge-latin` | None | Merge Latin and emoji glyphs from another font file |
+| `--workers` | Auto | Number of parallel worker processes |
 
-### 目录结构
+### Repository Structure
 
 ```text
 ZhongWeiYuanFang/
 ├── assets/
-│   └── specimen.png               # 效果样张
+│   └── specimen.png               # Font specimen preview
 ├── fonts/
-│   ├── 中维圆方_CJK_SC_TC_JP.ttf   # TrueType 成品
-│   └── 中维圆方_CJK_SC_TC_JP.otf   # OpenType CFF 成品
+│   ├── 中维圆方_CJK_SC_TC_JP.ttf   # TrueType font
+│   └── 中维圆方_CJK_SC_TC_JP.otf   # OpenType CFF font
 ├── src/
-│   └── doors_font_maker.py        # 字体生成脚本
-├── OFL.txt                        # SIL OFL 1.1 协议
-├── requirements.txt               # Python 依赖
-└── README.md
+│   └── doors_font_maker.py        # Font generation script
+├── OFL.txt                        # SIL Open Font License 1.1
+├── requirements.txt               # Python dependencies
+├── README.md                      # English documentation
+└── README_zh-CN.md                # Simplified Chinese documentation
 ```
 
 </details>
 
-## 协议与致谢
+## License & Credits
 
-- **开源协议**：本字体依据 **[SIL Open Font License 1.1](OFL.txt)** 开源。个人、维基、视频、游戏模组和商用设计均可免费使用，也可自由修改与分发（需保留 `OFL.txt` 与原版权声明，不得单独售卖字体文件本身）。
-- **CJK 底字**：衍生自 Adobe / Google 开源的 [Source Han Sans / Noto Sans CJK](https://github.com/adobe-fonts/source-han-sans)（SIL OFL 1.1）。
-- **英文与 Emoji**：来自 **DARKOVARD** 的 `DOORS (Revamped)`，已获原作者授权合入。
+- **License**: Released under the **[SIL Open Font License 1.1](OFL.txt)**. Free for personal, wiki, video, game mod, and commercial use, as well as modification and redistribution (keep `OFL.txt` and copyright notices intact; font files may not be sold by themselves).
+- **CJK Base**: Derived from [Source Han Sans / Noto Sans CJK](https://github.com/adobe-fonts/source-han-sans) by Adobe / Google (SIL OFL 1.1).
+- **Latin & Emojis**: From `DOORS (Revamped)` by **DARKOVARD**, included with permission from the author.
