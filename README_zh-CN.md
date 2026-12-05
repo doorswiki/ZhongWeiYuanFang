@@ -42,9 +42,35 @@
 
 - **[`中维圆方_CJK_SC_TC_JP.ttf`](fonts/中维圆方_CJK_SC_TC_JP.ttf)** — 兼容性最广，适合 Windows / Office / 剪映 / 游戏引擎
 - **[`中维圆方_CJK_SC_TC_JP.otf`](fonts/中维圆方_CJK_SC_TC_JP.otf)** — 体积更小，适合 Adobe / Affinity 等排版与设计软件
+- **[`ZhongWeiYuanFangCJK-Regular.woff2`](fonts/ZhongWeiYuanFangCJK-Regular.woff2)** — 网页专用 WOFF2 格式，体积最小，适合网站与 Web 应用
 
 > [!TIP]
-> `.ttf` 与 `.otf` 二选一安装即可，避免软件内出现重名冲突。安装后在字体列表中搜索 **「中维圆方 CJK SC/TC/JP」**。
+> `.ttf` 与 `.otf` 二选一安装即可，避免软件内出现重名冲突。安装后在字体列表中搜索 **「中维圆方 CJK SC/TC/JP」**。`.woff2` 不会安装到系统中，请通过网页的 `@font-face` 加载。
+
+### 以 @font-face 方式安装 WOFF2 网页字体
+
+浏览器通过 CSS 的 `@font-face` 加载 WOFF2 文件，而不是系统字体安装器。在样式表中加入：
+
+```css
+@font-face {
+  font-family: 'doorsfont';
+  src: url('https://cdn.jsdelivr.net/gh/doorswiki/ZhongWeiYuanFang@main/fonts/ZhongWeiYuanFangCJK-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+```
+
+之后即可在 CSS 中任意引用该字体族：
+
+```css
+body {
+  font-family: 'doorsfont', sans-serif;
+}
+```
+
+> [!NOTE]
+> 若自行托管字体文件，可将 `src` 指向自己的副本，例如 `url('/fonts/ZhongWeiYuanFangCJK-Regular.woff2')`。建议保留 `format('woff2')` 提示与 `font-display: swap`，让文字在字体加载期间保持可见。
 
 ## 从源码生成
 
@@ -80,7 +106,8 @@ ZhongWeiYuanFang/
 │   └── specimen.png               # 效果样张
 ├── fonts/
 │   ├── 中维圆方_CJK_SC_TC_JP.ttf   # TrueType 成品
-│   └── 中维圆方_CJK_SC_TC_JP.otf   # OpenType CFF 成品
+│   ├── 中维圆方_CJK_SC_TC_JP.otf   # OpenType CFF 成品
+│   └── ZhongWeiYuanFangCJK-Regular.woff2  # WOFF2 网页字体
 ├── src/
 │   └── doors_font_maker.py        # 字体生成脚本
 ├── OFL.txt                        # SIL OFL 1.1 协议

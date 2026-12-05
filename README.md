@@ -38,13 +38,39 @@ Covers **33,746** Unicode characters, focusing on Simplified Chinese, Traditiona
 
 ## Download & Install
 
-Download either format from the [`fonts/`](fonts/) directory:
+Download any format from the [`fonts/`](fonts/) directory:
 
 - **[`中维圆方_CJK_SC_TC_JP.ttf`](fonts/中维圆方_CJK_SC_TC_JP.ttf)** — Widest compatibility; recommended for Windows, Office, video editors, and game engines
 - **[`中维圆方_CJK_SC_TC_JP.otf`](fonts/中维圆方_CJK_SC_TC_JP.otf)** — Smaller file size; works well in Adobe, Affinity, and desktop publishing tools
+- **[`ZhongWeiYuanFangCJK-Regular.woff2`](fonts/ZhongWeiYuanFangCJK-Regular.woff2)** — Web-optimized WOFF2; smallest file size for websites and web apps
 
 > [!TIP]
-> Install either `.ttf` or `.otf`—not both—to avoid duplicate font name conflicts. Once installed, look for **ZhongWeiYuanFang CJK SC/TC/JP** (or **中维圆方 CJK SC/TC/JP**) in your font picker.
+> Install either `.ttf` or `.otf`—not both—to avoid duplicate font name conflicts. Once installed, look for **ZhongWeiYuanFang CJK SC/TC/JP** (or **中维圆方 CJK SC/TC/JP**) in your font picker. The `.woff2` file is not installed system-wide; load it in a web page with `@font-face` instead.
+
+### Install WOFF2 as a Web Font
+
+Browsers load the WOFF2 file through CSS `@font-face` rather than the system font installer. Add this to your stylesheet:
+
+```css
+@font-face {
+  font-family: 'doorsfont';
+  src: url('https://cdn.jsdelivr.net/gh/doorswiki/ZhongWeiYuanFang@main/fonts/ZhongWeiYuanFangCJK-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+```
+
+Then reference the family anywhere in your CSS:
+
+```css
+body {
+  font-family: 'doorsfont', sans-serif;
+}
+```
+
+> [!NOTE]
+> If you host the file yourself, point `src` at your own copy, e.g. `url('/fonts/ZhongWeiYuanFangCJK-Regular.woff2')`. Keep the `format('woff2')` hint and `font-display: swap` so text stays visible while the font loads.
 
 ## Build from Source
 
@@ -80,7 +106,8 @@ ZhongWeiYuanFang/
 │   └── specimen.png               # Font specimen preview
 ├── fonts/
 │   ├── 中维圆方_CJK_SC_TC_JP.ttf   # TrueType font
-│   └── 中维圆方_CJK_SC_TC_JP.otf   # OpenType CFF font
+│   ├── 中维圆方_CJK_SC_TC_JP.otf   # OpenType CFF font
+│   └── ZhongWeiYuanFangCJK-Regular.woff2  # WOFF2 web font
 ├── src/
 │   └── doors_font_maker.py        # Font generation script
 ├── OFL.txt                        # SIL Open Font License 1.1
