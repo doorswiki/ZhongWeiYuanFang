@@ -95,4 +95,4 @@ ZhongWeiYuanFang/
 
 - **开源协议**：本字体依据 **[SIL Open Font License 1.1](OFL.txt)** 开源。个人、维基、视频、游戏模组和商用设计均可免费使用，也可自由修改与分发（需保留 `OFL.txt` 与原版权声明，不得单独售卖字体文件本身）。
 - **CJK 底字**：衍生自 Adobe / Google 开源的 [Source Han Sans / Noto Sans CJK](https://github.com/adobe-fonts/source-han-sans)（SIL OFL 1.1）。
-- **英文与 Emoji**：来自 **DARKOVARD** 的 `DOORS (Revamped)`，已获原作者授权合入。
+- **独立性说明与英文/Emoji 来源**：**中维圆方 CJK SC/TC/JP（ZhongWeiYuanFang CJK SC/TC/JP）** 是由 [DOORS 中文维基](https://zh.doorsgame.wiki) 维护的独立开源 CJK 字体，以 **Source Han Sans / Noto Sans CJK** 为底字，并合入了 **DARKOVARD** 制作的 `DOORS (Revamped)`（SIL OFL 1.1，已获原作者授权）拉丁字形与自定义 Emoji 以保持视觉一致，并非 `DOORS (Revamped)` 的直接修改版或多语言分支。

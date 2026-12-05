@@ -1,6 +1,6 @@
 Copyright (c) 2026 ZhongWeiYuanFang (中维圆方) Authors.
 Derived from Source Han Sans / Noto Sans CJK (Copyright 2014-2024 Adobe / Google, SIL Open Font License 1.1)
-and DOORS (Revamped) Latin & Emoji glyphs by DARKOVARD (used with permission from the author).
+and DOORS (Revamped) Latin & Emoji glyphs by DARKOVARD (SIL Open Font License 1.1, https://openfontlicense.org/open-font-license-official-text/).
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
